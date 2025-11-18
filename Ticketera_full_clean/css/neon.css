@@ -1,0 +1,48 @@
+body {
+    background: radial-gradient(circle at top, #1a2340, #0b0f1a 60%, #000000);
+    color: #f5f7ff;
+    font-family: Arial, sans-serif;
+}
+.login-container, .register-container {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 26px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.4);
+    text-align: center;
+    backdrop-filter: blur(4px);
+}
+input, select {
+    width: 100%;
+    padding: 11px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.30);
+    background: rgba(255,255,255,0.15);
+    color: #f1f1f1;
+}
+input::placeholder { color: #d6d6d6; }
+button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(90deg, #ff64e6, #3ee8ff);
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 12px #ff64e6, 0 0 18px #3ee8ff;
+}
+.error {
+    background: rgba(255, 77, 77, 0.25);
+    color: #ffe5e5;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    border-left: 3px solid #ff4d4d;
+}
+.ok { background: rgba(0,255,0,0.08); color:#dfffdc; padding:8px; border-radius:6px;}
